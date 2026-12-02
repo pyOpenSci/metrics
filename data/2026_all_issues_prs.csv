@@ -177,6 +177,7 @@ bug: syntax error causing broken link,2026-01-13 03:05:56,2026-01-13 03:08:53,cl
 Enh: align tests section better with our lessons,2026-01-13 02:29:18,2026-04-16 00:00:33,closed,,lwasser,United States,staff,python-package-guide,pulls
 Update Japanese translation files,2026-01-04 01:02:42,2026-05-20 18:37:59,closed,,tkoyama010,Japan,contributor,python-package-guide,pulls
 Fix some punctuation and formatting,2026-01-03 08:48:45,2026-02-14 00:55:53,closed,,hugovk,"Helsinki, Finland",contributor,python-package-guide,pulls
+"docs: consolidate duplicated ""types of editors"" content",2026-12-01 17:59:06,,open,,InessaPawson,,contributor,software-peer-review,issues
 enh: the instrutions for how editorial information ends up in our metrics dashboards,2026-10-28 20:18:48,,open,,lwasser,United States,staff,software-peer-review,issues
 bug: move the automate parts of onboarding editors to somewhere more appropriate (potentially(,2026-10-28 20:14:26,,open,,lwasser,United States,staff,software-peer-review,issues
 docs(feat): is there a better way to evaluate how many public functions have docstrings or list that somehow vs manually doing it?,2026-10-28 20:12:42,,open,,lwasser,United States,staff,software-peer-review,issues
@@ -190,6 +191,7 @@ merge conflict markers in the docs,2026-05-11 21:07:34,,open,"help wanted, sprin
 Do we want to quantify how much human effort vs machine effort and if so HOW??,2026-05-11 18:14:40,,open,,lwasser,United States,staff,software-peer-review,issues
 enh: consider development history criteria similar to what JOSS has,2026-01-20 20:07:52,,open,,lwasser,United States,staff,software-peer-review,issues
 Update package examples for scope and link to categories on the package listing page,2026-01-20 20:03:39,,open,,lwasser,United States,staff,software-peer-review,issues
+Make 6-month reviewer gap a suggestion instead of a criterion,2026-11-30 18:51:12,2026-12-01 00:46:05,closed,,crhea93,"Montreal, QC, CANADA",contributor,software-peer-review,pulls
 "docs: update README for Netlify previews, drop CircleCI references",2026-10-11 16:55:52,2026-10-23 01:21:51,closed,,InessaPawson,,contributor,software-peer-review,pulls
 chore(ci): remove circleci in favor of netlify,2026-10-08 20:09:16,2026-10-11 16:49:42,closed,infrastructure,lwasser,United States,staff,software-peer-review,pulls
 docs: make the generative AI policy easier to find and link to it to avoid duplicate copy in our books,2026-10-08 20:00:27,2026-10-28 20:28:22,closed,,lwasser,United States,staff,software-peer-review,pulls
@@ -267,6 +269,7 @@ chore(ci): Increase updates cooldown to 7 days,2026-01-17 03:26:25,2026-01-20 21
 Only log warning if URLs are failing to resolve,2026-01-16 17:48:19,2026-01-17 04:06:19,closed,,banesullivan,United States,contributor,pyosMeta,pulls
 chore: Group GitHub Action updates into a single PR,2026-01-15 22:26:20,2026-01-20 21:24:43,closed,,eliotwrobson,NYC,contributor,pyosMeta,pulls
 Add cooldown to dependabot.yaml,2026-01-07 02:53:02,2026-01-15 23:34:26,closed,,InessaPawson,,contributor,pyosMeta,pulls
+BUG: (Please describe your issue),2026-12-01 01:04:58,,open,bug,crhea93,"Montreal, QC, CANADA",contributor,pyopensci.github.io,issues
 FEATURE: add last release date to projects cards on the website,2026-10-11 16:19:00,,open,"enhancement, sprintable",InessaPawson,,contributor,pyopensci.github.io,issues
 Update links to the Software Review Editor Guide,2026-09-18 18:33:07,2026-09-21 16:38:51,closed,bug,flpm,"New York, NY",contributor,pyopensci.github.io,issues
 Bug(security): lovetoknow slack action pins us to node 20 which we don't want,2026-08-05 23:13:50,,open,recommend:close,lwasser,United States,staff,pyopensci.github.io,issues
@@ -416,9 +419,9 @@ docs: remove link to PyOS Discourse,2026-04-13 16:04:05,2026-04-16 05:29:48,clos
 fix: misspellings,2026-04-11 19:50:57,2026-04-16 14:42:59,closed,,InessaPawson,,contributor,handbook,pulls
 "tawjih: File-based, standard-library-only engine for auditable LLM workflows",2026-11-22 10:58:25,2026-11-24 00:12:47,closed,"0/pre-review-checks, New Submission!",AlmodinyMk,,contributor,software-submission,issues
 Pre-submission inquiry: spxa,2026-11-21 03:43:49,2026-11-21 12:36:59,closed,presubmission,Nityahapani,,contributor,software-submission,issues
-Submitting the Mantis-RTM repo for review,2026-11-20 14:27:34,,open,"2/seeking-reviewers, ⌛ pending-maintainer-response, 1/editor-assigned",uliw,"Toronto, ON, Canada ",contributor,software-submission,issues
+Submitting the Mantis-RTM repo for review,2026-11-20 14:27:34,,open,"2/seeking-reviewers, 1/editor-assigned",uliw,"Toronto, ON, Canada ",contributor,software-submission,issues
 mantis_rtm  pre-submission inquiry,2026-11-19 18:56:36,2026-11-20 13:43:44,closed,"presubmission, New Submission!, Submission Requested",uliw,"Toronto, ON, Canada ",contributor,software-submission,issues
-[SUBMISSION] - scikit-clarans,2026-11-11 06:41:03,,open,2/seeking-reviewers,ThienNguyen3001,"Hồ Chí Minh City, Vietnam",contributor,software-submission,issues
+[SUBMISSION] - scikit-clarans,2026-11-11 06:41:03,,open,3/reviewers-assigned,ThienNguyen3001,"Hồ Chí Minh City, Vietnam",contributor,software-submission,issues
 [Presubmission Inquiry]: scikit-clarans,2026-11-04 04:01:35,2026-11-11 20:29:53,closed,"presubmission, Submission Requested",ThienNguyen3001,"Hồ Chí Minh City, Vietnam",contributor,software-submission,issues
 xarray-binfile: xarray backend for raw binary files,2026-11-03 21:51:39,,open,4/reviews-in-awaiting-changes,fschuch,"Porto Alegre, Brazil",contributor,software-submission,issues
 PySAD: streaming anomaly detection in Python,2026-10-28 20:57:27,,open,3/reviewers-assigned,selimfirat,"London, UK",contributor,software-submission,issues
@@ -438,7 +441,7 @@ bssunfold,2026-10-01 14:21:51,,open,5/awaiting-reviewer-response,Radiationsafety
 TSGap: Composable time-series missingness simulation for imputation benchmarking,2026-09-27 21:44:20,2026-11-10 17:06:33,closed,6/pyOS-approved,feruzoripov,"Tucson, Arizona",contributor,software-submission,issues
 PyCodeCommenter,2026-09-26 15:51:14,2026-09-28 14:28:55,closed,Submission Requested,AmosQuety,Uganda,contributor,software-submission,issues
 Zink,2026-09-25 19:40:53,,open,"4/reviews-in-awaiting-changes, ⌛ pending-maintainer-response",deepanwadhwa,,contributor,software-submission,issues
-Orthograph: python package for graph data governance,2026-09-25 18:43:57,,open,0/seeking-editor,marcostenta,Basel-Switzerland,contributor,software-submission,issues
+Orthograph: python package for graph data governance,2026-09-25 18:43:57,,open,1/editor-assigned,marcostenta,Basel-Switzerland,contributor,software-submission,issues
 Orthograph: python package for graph data governance,2026-09-25 08:25:39,2026-09-25 14:04:05,closed,"0/pre-review-checks, New Submission!",marcostenta,Basel-Switzerland,contributor,software-submission,issues
 Submission: BehaviourSim: Synthetic Sequential Behavioral Data Generation Platform,2026-09-19 10:58:33,2026-09-22 14:01:06,closed,"0/pre-review-checks, New Submission!",gtathelegend,Jaipur,contributor,software-submission,issues
 Submission: purgedcv (cross-validation for time-series and panel data),2026-09-12 12:29:32,2026-11-16 17:24:59,closed,6/pyOS-approved,eslazarev,Tel Aviv,contributor,software-submission,issues
@@ -449,7 +452,7 @@ daftar,2026-09-03 06:07:02,2026-09-18 17:35:17,closed,presubmission,aslansd,"Teh
 Pre-submission inquiry: Modelstamp — integrity and environment verification for reproducible machine-learning artifacts,2026-09-02 20:26:27,2026-09-17 20:12:48,closed,presubmission,AnaghaDhekne,,contributor,software-submission,issues
 mismap-qc,2026-09-01 11:30:04,,open,0/seeking-editor,foertsch,"Zurich, Switzerland",contributor,software-submission,issues
 MLReproMutate: Mutation Testing for Reproducibility Safeguards in Machine-Learning Research Software,2026-08-30 10:16:43,,open,"0/pre-review-checks, 5/awaiting-reviewer-response",ilyuka,,contributor,software-submission,issues
-comprisk: competing-risks survival analysis in Python,2026-08-27 02:38:08,,open,0/seeking-editor,sunnyadn,Canada & US,contributor,software-submission,issues
+comprisk: competing-risks survival analysis in Python,2026-08-27 02:38:08,,open,3/reviewers-assigned,sunnyadn,Canada & US,contributor,software-submission,issues
 bssunfold,2026-08-20 13:13:07,2026-10-01 16:14:37,closed,0/seeking-editor,Radiationsafety,Russia,contributor,software-submission,issues
 [New Submission] research-timeline,2026-08-10 17:55:27,,open,3/reviewers-assigned,Strugiss,,contributor,software-submission,issues
 Presubmission Inquiry: PhilanthroPy — scikit-learn estimators and metrics for nonprofit / academic-medical-center fundraising analytics,2026-08-02 22:46:35,2026-09-25 15:01:49,closed,"presubmission, currently-out-of-scope",shivamlalakiya,,contributor,software-submission,issues
@@ -471,7 +474,7 @@ AMFOrA: A digital toolkit for archaeological ceramic analysis,2026-06-08 20:55:3
 Presubmission Inquiry: graph-hypothesis,2026-06-06 20:47:51,2026-09-25 15:21:04,closed,"presubmission, ⌛ pending-maintainer-response",NikolaTesla-007,,contributor,software-submission,issues
 Submit HARMONSMILE for pyOpenSci review,2026-06-06 08:50:24,,open,1/editor-assigned,NanoBiostructuresRG,"MONTERREY, MEXICO",contributor,software-submission,issues
 Presubmission inquiry: NOAA-Spec for deterministic NOAA ISD cleaning,2026-05-31 03:47:00,2026-09-10 15:16:46,closed,"presubmission, currently-out-of-scope",balajikesavan90,,contributor,software-submission,issues
-dsigma,2026-05-25 12:39:45,,open,"3/reviewers-assigned, 4/reviews-in-awaiting-changes, astropy",johannesulf,"Washington, DC",contributor,software-submission,issues
+dsigma,2026-05-25 12:39:45,,open,"4/reviews-in-awaiting-changes, astropy",johannesulf,"Washington, DC",contributor,software-submission,issues
 Presubmission: purgedcv (scikit-learn-compatible purged cross-validation for time-series ML),2026-05-23 14:41:38,2026-06-09 15:49:33,closed,"presubmission, Submission Requested",eslazarev,Tel Aviv,contributor,software-submission,issues
 [Presubmission]: pricehub - unified Python interface for OHLC data from cryptocurrency exchanges,2026-05-20 12:28:07,2026-06-09 15:50:35,closed,"presubmission, currently-out-of-scope",eslazarev,Tel Aviv,contributor,software-submission,issues
 AMFOrA: A digital toolkit for archaeological ceramic analysis,2026-05-14 18:32:55,2026-05-28 20:24:02,closed,"presubmission, Submission Requested",aleciaco,,contributor,software-submission,issues
@@ -545,7 +548,18 @@ Update files for formatting and correct pre-commit warnings,2026-04-16 01:19:15,
 enh: add open new submission to peer review status dashboard,2026-01-31 18:28:15,2026-02-02 20:10:46,closed,,crhea93,"Montreal, QC, CANADA",contributor,peer-review-metrics,pulls
 ## Get started using packagename in readme.md is wrong,2026-06-02 16:29:47,,open,,jbemis99,,contributor,pyosPackage,issues
 Update hatch config for hatch v1.16,2026-01-05 23:17:29,2026-01-06 15:51:17,closed,,eigenbrot,,contributor,pyosPackage,pulls
+Update pyos sphinx theme with hugo website template theme colors fonts and styles,2026-12-01 00:36:48,,open,,lwasser,United States,staff,pyos-sphinx-theme,issues
+Chore: Pin github actions and apply action lock file,2026-12-01 00:21:49,2026-12-01 02:37:19,closed,,lwasser,United States,staff,pyos-sphinx-theme,issues
 Revise https://www.pyopensci.org/pyos-sphinx-theme/,2026-03-08 14:14:17,2026-10-16 17:49:02,closed,,InessaPawson,,contributor,pyos-sphinx-theme,issues
+feat: migrate tables to pyos themes and improve readability / contrast ,2026-12-02 01:59:40,,open,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+"feat: brand purple header, footer, and white logo chrome",2026-12-02 01:52:38,,open,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+chore(deps): update sass and package-lock file and turn on dependabot,2026-12-01 03:03:08,2026-12-01 03:17:50,closed,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+feat: align brand color tokens and self-host Nunito Sans,2026-12-01 02:36:07,2026-12-02 01:44:09,closed,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+chore: update nox/uv and python 3.12,2026-12-01 02:34:47,2026-12-02 01:40:40,closed,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+chore: setup netlify build,2026-12-01 00:57:20,2026-12-01 00:59:00,closed,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+chore: remove manual copyright,2026-12-01 00:43:34,2026-12-01 00:44:13,closed,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+chore: pin actions and apply lock file,2026-12-01 00:22:41,2026-12-01 02:37:17,closed,,lwasser,United States,staff,pyos-sphinx-theme,pulls
+chore: update nox file to use uv backend and upgrade python,2026-11-30 23:37:58,2026-12-01 02:32:33,closed,,lwasser,United States,staff,pyos-sphinx-theme,pulls
 Add zizmor pre-commit hook configuration,2026-10-30 11:28:21,2026-10-30 15:23:44,closed,,willingc,San Diego,contributor,pyos-sphinx-theme,pulls
 Make ogp_site_name configurable per book,2026-10-16 17:46:52,2026-10-22 20:07:14,closed,,InessaPawson,,contributor,pyos-sphinx-theme,pulls
 docs: refine pyOS theme description,2026-08-08 21:05:25,2026-09-21 15:36:19,closed,,InessaPawson,,contributor,pyos-sphinx-theme,pulls
