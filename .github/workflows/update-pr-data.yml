@@ -9,13 +9,16 @@ on:
     # Runs at 11pm on December 31st every year
     - cron: "0 23 31 12 *"
 
-env:
-  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+permissions: {}
 
 jobs:
   run-meta:
     if: github.repository_owner == 'pyopensci'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Check out the code
         with:
@@ -64,6 +67,8 @@ jobs:
     runs-on: ubuntu-latest
     needs: run-meta
     if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
     steps:
       - name: Check out the code
         with:
@@ -77,6 +82,11 @@ jobs:
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
+          # Custom token so the PR's checks run; PRs opened with GITHUB_TOKEN
+          # don't run them automatically.
+          # https://github.com/peter-evans/create-pull-request/blob/main/docs/concepts-guidelines.md#triggering-further-workflow-runs
+          # The action only reads the `token` input, not the GITHUB_TOKEN env var.
+          token: ${{ secrets.PYOS_PR_TOKEN }}
           add-paths: |
             data/*.csv
           author: Leah <leah@pyopensci.org>
@@ -85,7 +95,3 @@ jobs:
           commit-message: "Update: issue, pr and contrib metadata file for current year"
           delete-branch: true
           title: Update contributor and review data
-        env:
-          # Custom token needed to trigger PR checks, as GITHUB_TOKEN won't
-          # https://github.com/peter-evans/create-pull-request/blob/main/docs/concepts-guidelines.md#triggering-further-workflow-runs
-          GITHUB_TOKEN: ${{ secrets.PYOS_PR_TOKEN }}

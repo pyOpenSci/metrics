@@ -3,4 +3,5 @@ rules:
     ignore:
       - add-to-help-project.yml:23:29
       - deploy.yml:76:29
-      - update-pr-data.yml:99:29
+      - update-pr-data.yml:47:29
+      - update-pr-data.yml:89:22
